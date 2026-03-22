@@ -1,0 +1,127 @@
+h1 {
+    text-align: center;
+    animation-name: color;
+    animation-duration: 15s;
+    animation-iteration-count: infinite;
+}
+
+body {
+    background-color: grey;
+}
+
+fieldset {
+    background-color: white;
+    border-color: black;
+}
+
+@keyframes color {
+    0%   { color: black; }
+    10%  { color: red; }
+    20%  { color: yellow; }
+    30%  { color: rgb(4, 255, 0); }
+    40%  { color: rgb(4, 213, 255); }
+    50%  { color: blue; }
+    60%  { color: purple; }
+    70%  { color: rgb(255, 192, 253); }
+    80%  { color: rgb(255, 4, 167); }
+    90%  { color: white; }
+    100% { color: black; }
+}
+
+/* --- Afficher.php : center books table + action buttons --- */
+.page-afficher .books-table-wrap,
+.page-afficher .afficher-actions {
+    text-align: center;
+    width: 100%;
+    margin: 1rem auto;
+}
+.books-table{
+    background-color: white;
+}
+.page-afficher .books-table {
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: collapse;
+}
+
+.page-afficher .books-table th,
+.page-afficher .books-table td {
+    padding: 0.4rem 0.75rem;
+}
+
+.page-afficher .afficher-actions table {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- Link-style buttons : white text, distinct backgrounds --- */
+button.btn-link {
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+button.btn-link a {
+    display: inline-block;
+    padding: 0.55rem 1.1rem;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+    transition: filter 0.15s ease, transform 0.1s ease;
+}
+
+button.btn-link a:hover {
+    filter: brightness(1.08);
+}
+
+button.btn-link a:active {
+    transform: translateY(1px);
+}
+
+button.btn-add a {
+    background-color: #2e7d32;
+}
+
+button.btn-delete a {
+    background-color: #c62828;
+}
+
+button.btn-modify a {
+    background-color: #1565c0;
+}
+
+button.btn-return a {
+    background-color: #6a1b9a;
+}
+
+/* --- Other pages : center Return --- */
+.page-form .return-wrap {
+    text-align: center;
+    width: 100%;
+    margin: 1rem auto;
+}
+
+/* Flash messages (after fieldset, before Return) */
+.page-form .form-message,
+.page-afficher .form-message {
+    text-align: center;
+    margin: 0.75rem auto 0.5rem;
+    padding: 0.5rem 1rem;
+    max-width: 42rem;
+}
+
+.form-message-ok {
+    color: #1b5e20;
+    background: #e8f5e9;
+    border-radius: 6px;
+}
+
+.form-message-error {
+    color: #b71c1c;
+    background: #ffebee;
+    border-radius: 6px;
+}
